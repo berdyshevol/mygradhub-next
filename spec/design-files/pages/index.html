@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>MyGradHub · All pages</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink); }
+  body { font-family: "Geist", -apple-system, system-ui, sans-serif; padding: 56px 48px 80px; max-width: 1100px; margin: 0 auto; }
+  h1 { font-family: "Newsreader", serif; font-weight: 400; font-size: 56px; margin: 0 0 6px; letter-spacing: -0.02em; line-height: 1; }
+  h1 em { font-style: italic; color: var(--terracotta); }
+  .sub { font-size: 15px; color: var(--ink-soft); margin: 0 0 8px; line-height: 1.5; max-width: 560px; }
+  .meta { font-family: "Geist Mono", monospace; font-size: 11px; letter-spacing: 0.08em; color: var(--ink-mute); margin-bottom: 48px; }
+  .group { margin-bottom: 40px; }
+  .group h2 { font-family: "Geist Mono", monospace; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-mute); margin: 0 0 16px; font-weight: 500; }
+  .group h2 b { color: var(--ink); font-weight: 500; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  a.card { display: block; padding: 18px 20px; border-radius: 16px; background: #fff; border: 1px solid var(--line); text-decoration: none; color: var(--ink); transition: transform .15s, box-shadow .15s, border-color .15s; }
+  a.card:hover { transform: translateY(-1px); border-color: var(--terracotta); box-shadow: 0 6px 20px rgba(31,22,17,.06); }
+  a.card .n { font-family: "Geist Mono", monospace; font-size: 11px; color: var(--terracotta); letter-spacing: .08em; }
+  a.card .t { font-family: "Newsreader", serif; font-size: 20px; margin-top: 4px; line-height: 1.15; }
+  a.card .r { font-family: "Geist Mono", monospace; font-size: 11px; color: var(--ink-mute); margin-top: 6px; }
+</style>
+</head>
+<body>
+<h1>All <em>pages.</em></h1>
+<p class="sub">13 pages mapped to the V1 product spec. Each opens its own standalone HTML file.</p>
+<div class="meta">13 PAGES · MOBILE-FIRST · IOS FRAME</div>
+
+
+<div class="group">
+  <h2><b>Public</b> · no auth required</h2>
+  <div class="grid">
+    <a class="card" href="01-homepage.html"><div class="n">01</div><div class="t">Homepage</div><div class="r">/</div></a>
+    <a class="card" href="02-signup.html"><div class="n">02</div><div class="t">Sign Up</div><div class="r">/signup</div></a>
+    <a class="card" href="03-login.html"><div class="n">03</div><div class="t">Log In</div><div class="r">/login</div></a>
+    <a class="card" href="04-forgot-password.html"><div class="n">04</div><div class="t">Forgot Password</div><div class="r">/forgot-password</div></a>
+    <a class="card" href="05-vendor-directory.html"><div class="n">05</div><div class="t">Vendor Directory</div><div class="r">/vendors</div></a>
+    <a class="card" href="06-vendor-profile.html"><div class="n">06</div><div class="t">Vendor Profile</div><div class="r">/vendors/[id]</div></a>
+    <a class="card" href="07-grad-page.html"><div class="n">07</div><div class="t">Grad Page</div><div class="r">/grad/[slug]</div></a>
+  </div>
+</div>
+
+<div class="group">
+  <h2><b>Authenticated</b> · family logged in</h2>
+  <div class="grid">
+    <a class="card" href="08-dashboard.html"><div class="n">08</div><div class="t">Dashboard</div><div class="r">/dashboard</div></a>
+    <a class="card" href="09-edit-profile.html"><div class="n">09</div><div class="t">Edit Profile</div><div class="r">/dashboard/edit</div></a>
+    <a class="card" href="10-photo-upload.html"><div class="n">10</div><div class="t">Photo Upload</div><div class="r">/dashboard/photos</div></a>
+    <a class="card" href="11-bookmarks.html"><div class="n">11</div><div class="t">My Bookmarks</div><div class="r">/bookmarks</div></a>
+  </div>
+</div>
+
+<div class="group">
+  <h2><b>Admin</b> · James only</h2>
+  <div class="grid">
+    <a class="card" href="12-admin-vendors.html"><div class="n">12</div><div class="t">Admin — Vendors</div><div class="r">/admin/vendors</div></a>
+    <a class="card" href="13-admin-inquiries.html"><div class="n">13</div><div class="t">Admin — Inquiries</div><div class="r">/admin/inquiries</div></a>
+  </div>
+</div>
+
+</body>
+</html>
